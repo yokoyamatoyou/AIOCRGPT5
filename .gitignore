@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+.env
+.venv/
+venv/
+
+# Build system files
+pyproject.toml
+poetry.lock
+
+# Legacy Windows run script
+run.bat
